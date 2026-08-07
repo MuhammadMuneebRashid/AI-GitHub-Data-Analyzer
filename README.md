@@ -105,4 +105,7 @@ This project is licensed under the MIT License.
 ## Author
 Muneeb
 
+<img width="1920" height="1080" alt="GitHub Repository Analyzer project" src="https://github.com/user-attachments/assets/0e94c7f0-aefc-4b45-9e62-4f173420400c" />
+
+
 Created using n8n, GitHub API, and Google Gemini to automate GitHub repository analysis.
